@@ -22,6 +22,11 @@ This module targets the **web portal** exclusively:
 
 - [HomeAssistant Component](https://github.com/sremy91/homeassistant-volkswagencarnet_web) -- custom component for Home Assistant built on top of this module
 
+The Home Assistant integration currently exposes this module as:
+- Sensors (mileage, last report timestamp, contracts count, service partner, system statuses)
+- Buttons (`request_update`, `request_history`)
+- Camera (`vehicle_images`) and Image entities (one per image)
+
 ## Installation
 
 ```sh
@@ -115,7 +120,7 @@ asyncio.run(main())
 | `request_update` | button | Trigger a new health report |
 | `vehicle_status` | sensor | Aggregated status object (portal tiles) |
 | `mileage_km` | sensor (km) | Current mileage |
-| `last_report_timestamp` | sensor (timestamp) | ISO timestamp of last report |
+| `last_report_timestamp` | sensor (timestamp) | Last report timestamp from `vehicle_status.data_timestamp` |
 | `model_name` | sensor | Commercial model name |
 | `license_plate` | sensor | License plate |
 | `status_freins` | sensor | Brake system status |
