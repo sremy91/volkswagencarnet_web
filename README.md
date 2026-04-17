@@ -7,7 +7,7 @@ purely via the public web interface.
 
 License: GPLv3. No guarantees -- free to use and contribute.
 
-## Difference with volkswagencarnet (API module)
+## Difference from volkswagencarnet (API module)
 
 The reference module [robinostlund/volkswagencarnet](https://github.com/robinostlund/volkswagencarnet)
 uses the Volkswagen Carnet / WeConnect REST APIs -- access that requires an active mobile-app subscription.
@@ -20,7 +20,7 @@ This module targets the **web portal** exclusively:
 
 ## Related repositories
 
-- [HomeAssistant Component](https://github.com/sremy91/homeassistant-volkswagencarnet_web) -- custom component for Home Assistant built on top of this module
+- [Home Assistant integration](https://github.com/sremy91/homeassistant-volkswagencarnet_web) -- custom component built on top of this module
 
 The Home Assistant integration currently exposes this module as:
 - Sensors (mileage, last report timestamp, contracts count, service partner, system statuses)
@@ -72,8 +72,8 @@ volkswagencarnet-web --action last
 
 | Action | Description |
 |---|---|
-| `last` | Last warninglights report + normalized `vehicle_status` (systems, mileage) |
-| `history` | Full warninglights report history |
+| `last` | Last warning lights report + normalized `vehicle_status` (systems, mileage) |
+| `history` | Full warning lights report history |
 | `request` | Request a new vehicle health report |
 | `images` | Exterior images in base64 (VILMA) |
 | `partner` | Service partner / dealer name and address |
